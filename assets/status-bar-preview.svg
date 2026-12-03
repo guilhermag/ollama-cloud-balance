@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="299" viewBox="0 0 760 299" role="img" aria-labelledby="title description">
+  <title id="title">Illustrative Preview (synthetic example values)</title>
+  <desc id="description">An example Orca bottom status bar with an Ollama Cloud balance, followed by legacy, purchased credit, and stale balance examples.</desc>
+  <rect width="760" height="299" rx="16" fill="#141923"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="24" y="36" fill="#e6edf6" font-size="17" font-weight="600">Illustrative Preview (synthetic example values)</text>
+    <rect x="24" y="55" width="712" height="61" rx="10" fill="#1d2634" stroke="#3b495e"/>
+    <circle cx="44" cy="86" r="4" fill="#80a7cf"/>
+    <text x="57" y="92" fill="#bdc9db" font-size="15">Workspace · main</text>
+    <rect x="542" y="66" width="183" height="39" rx="7" fill="#223b53" stroke="#4c7499"/>
+    <path d="M565 92h-11a4 4 0 1 1 .7-7.9 5.5 5.5 0 0 1 10.4 1.2A3.4 3.4 0 0 1 565 92Z" transform="translate(4 -1)" fill="none" stroke="#ade0ff" stroke-width="1.5" stroke-linejoin="round"/>
+    <text x="582" y="92" fill="#e4f3ff" font-size="15" font-weight="600">Ollama · US$ 12,40</text>
+    <g font-size="14">
+      <rect x="24" y="137" width="712" height="40" rx="8" fill="#1e2735"/>
+      <rect x="24" y="185" width="712" height="40" rx="8" fill="#1e2735"/>
+      <rect x="24" y="233" width="712" height="40" rx="8" fill="#30281f"/>
+      <g fill="#bbc9da">
+        <text x="40" y="162">Legacy plan</text>
+        <text x="40" y="210">Purchased credits</text>
+        <text x="40" y="258" fill="#e6c393">Stale balance</text>
+      </g>
+      <g fill="#e6edf6" font-weight="600">
+        <text x="224" y="162">Ollama · sessão 75% · semana 40%</text>
+        <text x="224" y="210">Ollama · US$ 12,40 · extra US$ 25,00</text>
+        <text x="224" y="258" fill="#ffda9f">Ollama · US$ 12,40 · desatualizado</text>
+      </g>
+    </g>
+  </g>
+</svg>

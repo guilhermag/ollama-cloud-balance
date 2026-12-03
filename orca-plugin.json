@@ -1,0 +1,46 @@
+{
+  "manifestVersion": 2,
+  "id": "ollama-cloud-balance",
+  "publisher": "guilhermag",
+  "name": "Ollama Cloud Balance",
+  "version": "0.1.0",
+  "description": "Display your remaining Ollama Cloud balance in the Orca status bar.",
+  "license": "MIT",
+  "engines": {
+    "orca": ">=1.4.248"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "capabilities": [
+    {
+      "kind": "secrets:own"
+    }
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "id": "refresh-balance",
+        "title": "Ollama Cloud: Refresh Balance"
+      }
+    ],
+    "statusBarItems": [
+      {
+        "id": "balance",
+        "text": "Ollama · ...",
+        "icon": "cloud",
+        "tooltip": "Ollama Cloud Balance (click to refresh)",
+        "command": "refresh-balance"
+      }
+    ],
+    "panels": [
+      {
+        "id": "settings",
+        "title": "Ollama Cloud Balance",
+        "icon": "cloud",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  }
+}
